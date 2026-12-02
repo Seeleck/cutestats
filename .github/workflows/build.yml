@@ -38,7 +38,7 @@ jobs:
       - name: Install Cutefish toolkit
         run: |
           apt-get update
-          apt-get install -y --no-install-recommends curl cmake g++ gettext pkg-config
+          apt-get install -y --no-install-recommends curl cmake g++ gettext make pkg-config
           curl -fsSLo /usr/share/keyrings/cutefish.asc https://download.cutefish.org/debian/cutefish.asc
           echo "deb [signed-by=/usr/share/keyrings/cutefish.asc] https://download.cutefish.org/debian trixie-nightly main" \
             > /etc/apt/sources.list.d/cutefish.list
