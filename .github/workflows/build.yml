@@ -1,0 +1,54 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  translations:
+    name: Check translations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install gettext
+        run: sudo apt-get update && sudo apt-get install -y gettext
+      - name: Check catalogs
+        run: |
+          for po in po/*.po; do
+            echo "== $po"
+            msgfmt --check -o /dev/null "$po"
+          done
+
+  build:
+    name: Build on Debian 13
+    runs-on: ubuntu-latest
+    container: debian:trixie
+    env:
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - name: Prepare container
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git
+      - uses: actions/checkout@v4
+      - name: Install Cutefish toolkit
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends curl cmake g++ gettext pkg-config
+          curl -fsSLo /usr/share/keyrings/cutefish.asc https://download.cutefish.org/debian/cutefish.asc
+          echo "deb [signed-by=/usr/share/keyrings/cutefish.asc] https://download.cutefish.org/debian trixie-nightly main" \
+            > /etc/apt/sources.list.d/cutefish.list
+          apt-get update
+          apt-get install -y --no-install-recommends cutefish-toolkit
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build -j"$(nproc)"
+      - name: Check translations
+        run: cmake --build build --target check-translations
+      - name: Run tests
+        run: ctest --test-dir build --output-on-failure

@@ -1,0 +1,160 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: cutefish-cutestats\n"
+"Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
+"POT-Creation-Date: 2026-12-02 13:33+0100\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/app.cpp
+msgid "CPU"
+msgstr "CPU"
+
+#: src/app.cpp
+msgid "GPU"
+msgstr "GPU"
+
+#: src/app.cpp
+msgid "RAM"
+msgstr "RAM"
+
+#: src/app.cpp
+msgid "Disk"
+msgstr "Disk"
+
+#: src/app.cpp
+msgid "Network"
+msgstr "Network"
+
+#: src/app.cpp
+msgid "CPU format"
+msgstr "CPU format"
+
+#: src/app.cpp
+msgid "Total percentage"
+msgstr "Total percentage"
+
+#: src/app.cpp
+msgid "Per core"
+msgstr "Per core"
+
+#: src/app.cpp
+msgid "RAM format"
+msgstr "RAM format"
+
+#: src/app.cpp
+msgid "Percentage"
+msgstr "Percentage"
+
+#: src/app.cpp
+msgid "Used amount"
+msgstr "Used amount"
+
+#: src/app.cpp
+msgid "Refresh every"
+msgstr "Refresh every"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+#: src/app.cpp
+msgid "Quit"
+msgstr "Quit"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{n} core"
+msgid_plural "{n} cores"
+msgstr[0] "{n} core"
+msgstr[1] "{n} cores"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{percent} · {cores}"
+msgstr "{percent} · {cores}"
+
+#: src/app.cpp
+msgid "no sensor"
+msgstr "no sensor"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{used} / {total}"
+msgstr "{used} / {total}"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{percent} · {used} / {total}"
+msgstr "{percent} · {used} / {total}"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{percent} · {free} free"
+msgstr "{percent} · {free} free"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "↑ {up} ↓ {down}"
+msgstr "↑ {up} ↓ {down}"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{name} {percent} · {cores}"
+msgstr "{name} {percent} · {cores}"
+
+#: src/app.cpp
+msgid "Cores:"
+msgstr "Cores:"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{name} {percent}"
+msgstr "{name} {percent}"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{name} no sensor"
+msgstr "{name} no sensor"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{name} {percent} · {used} of {total}"
+msgstr "{name} {percent} · {used} of {total}"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{name} / {percent} · {free} free of {total}"
+msgstr "{name} / {percent} · {free} free of {total}"
+
+#: src/app.cpp
+#, python-brace-format
+msgid "{name} ↑ {up} ↓ {down}"
+msgstr "{name} ↑ {up} ↓ {down}"
+
+#: src/main.cpp
+msgid ""
+"The compositor does not offer cutefish_status_item_v1.\n"
+"Cutefish with the new menu bar is required."
+msgstr ""
+"The compositor does not offer cutefish_status_item_v1.\n"
+"Cutefish with the new menu bar is required."
+
+#: data/cutefish-cutestats.desktop data/cutefish-cutestats-autostart.desktop
+msgid "CuteStats"
+msgstr "CuteStats"
+
+#: data/cutefish-cutestats.desktop data/cutefish-cutestats-autostart.desktop
+msgid "CPU, GPU, memory, disk and network in the menu bar"
+msgstr "CPU, GPU, memory, disk and network in the menu bar"
+
+#: data/cutefish-cutestats.desktop
+msgid "system;monitor;cpu;gpu;ram;memory;disk;network;"
+msgstr "system;monitor;cpu;gpu;ram;memory;disk;network;"

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CuteStats
+Comment=CPU, GPU, memory, disk and network in the menu bar
+Exec=cutestats
+Icon=utilities-system-monitor
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
